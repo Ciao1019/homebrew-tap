@@ -1,9 +1,9 @@
 cask "arcmd" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.9.3"
-  sha256 arm:   "1af2e0db1e67481baecff79770d8ef3ad4ca3bc03c651aee3bb9d3c755f2329d",
-         intel: "cf41413a90af78659c38355a450efd6ad79d3cd098e61e7706a37fdb8b7d28fc"
+  version "0.9.4"
+  sha256 arm:   "002f125f0ad6a74074710dfd9e12d3713aa8ac28ec4dbdf159e89f66675b5aec",
+         intel: "225c48c3e5dec1d5400071dfb275b7f8f6ce193b93b6f37f911c03ac37cbc02c"
 
   url "https://github.com/Ciao1019/ArcMD/releases/download/v#{version}/arcmd-#{version}-#{arch}.dmg"
   name "ArcMD"
@@ -16,7 +16,7 @@ cask "arcmd" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "ArcMD.app"
   binary "#{appdir}/ArcMD.app/Contents/MacOS/ArcMD", target: "arcmd"
