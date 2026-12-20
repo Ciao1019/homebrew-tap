@@ -12,23 +12,23 @@ class ArcmdCli < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/Ciao1019/ArcMD/releases/download/v0.9.4/arcmd-cli-0.9.4-darwin-arm64.tar.gz"
-      sha256 "30e16f876f64eaa0935f4b432f2183f2f22731fc0fe5be8c256d31c13693dbd5"
+      url "https://github.com/Ciao1019/ArcMD/releases/download/v0.9.5/arcmd-cli-0.9.5-darwin-arm64.tar.gz"
+      sha256 "439bc65007ae55ce14ce96f7e77431711bba9958cc4e6915f898896ded72a464"
     end
     on_intel do
-      url "https://github.com/Ciao1019/ArcMD/releases/download/v0.9.4/arcmd-cli-0.9.4-darwin-amd64.tar.gz"
-      sha256 "fa0688aa0e5bdc8038578452c1c4773b0c0f78e279d56205b7acc4ac63c5e432"
+      url "https://github.com/Ciao1019/ArcMD/releases/download/v0.9.5/arcmd-cli-0.9.5-darwin-amd64.tar.gz"
+      sha256 "75009c4c83a8c91b16e8e83d630330c40dacb970f0c560f7d0046802a6c00652"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Ciao1019/ArcMD/releases/download/v0.9.4/arcmd-cli-0.9.4-linux-arm64.tar.gz"
-      sha256 "bda92582b0554ae505c9540ce9d07ac64bb3ecd584d1322d035c2c7489d6c645"
+      url "https://github.com/Ciao1019/ArcMD/releases/download/v0.9.5/arcmd-cli-0.9.5-linux-arm64.tar.gz"
+      sha256 "74e623f1f0a6ca6c93cf84dc40987f1ae3ab7bf998ec96912c06aaa78eb6c50a"
     end
     on_intel do
-      url "https://github.com/Ciao1019/ArcMD/releases/download/v0.9.4/arcmd-cli-0.9.4-linux-amd64.tar.gz"
-      sha256 "ecd88d57bfb134f53b8e780f66c10f10ff66dd905742611fdf9f0c6bbca931e2"
+      url "https://github.com/Ciao1019/ArcMD/releases/download/v0.9.5/arcmd-cli-0.9.5-linux-amd64.tar.gz"
+      sha256 "5476387e38b5b4a3ef267306dee2cfdbaf8dbed103bf3a244a7cdf8ce9c3388a"
     end
   end
 
